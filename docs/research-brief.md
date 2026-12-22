@@ -14,6 +14,3 @@ The computed comparison is available in `../outputs/portfolio_comparison.csv`; p
 
 ## Limitations
 Results are sensitive to the short five-year sample, estimated means/covariances, annualization convention, 3% risk-free assumption and long-only constraints. Mean–variance optimization can produce unstable weights when expected returns and covariances are estimated with error. Historical results are not predictive and should not be interpreted as investment advice.
-
-## Academic integrity and provenance
-This is a reconstruction of the user's supplied FINS2624 iLab workbook and reflective writing. The project does not claim the original workbook calculations or data provenance have been independently audited. Confirm course publication rules and data licensing before public release of any raw inputs or assignment material.
