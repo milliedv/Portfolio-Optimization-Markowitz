@@ -1,1 +1,0 @@
-The original monthly return series is not included because the source vendor and redistribution licence were not documented. Obtain permission and place licensed data in monthly_returns.csv using monthly_returns_template.csv before rerunning the script.
