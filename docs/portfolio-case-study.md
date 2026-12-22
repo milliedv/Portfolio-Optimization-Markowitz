@@ -32,4 +32,4 @@ Python, pandas, NumPy, SciPy, Matplotlib, Excel, mean–variance optimization, c
 
 ## Limitations and integrity
 
-The analysis is based on 60 monthly observations and an assumed 3% risk-free rate. Portfolio weights and risk-return estimates are sensitive to the sample and estimation error. Transaction costs, taxes, liquidity and rebalancing are not modelled. The original data vendor and redistribution licence are not documented, so raw observations are excluded. This is an academic reconstruction of a FINS2624 iLab exercise, not investment advice.
+The analysis is based on 60 monthly observations and an assumed 3% risk-free rate. Portfolio weights and risk-return estimates are sensitive to the sample and estimation error. Transaction costs, taxes, liquidity and rebalancing are not modelled. The original data vendor and redistribution licence are not documented, so raw observations are excluded. This is an academic exercise, not investment advice.
