@@ -64,5 +64,3 @@ The published result CSVs and figures were regenerated from the user-provided wo
 ## Limitations
 
 The analysis uses a relatively short five-year sample. Expected returns and covariances are estimated from the same historical period, and optimized weights may be sensitive to estimation error. The risk-free rate is an assumption rather than a verified historical series. Transaction costs, taxes, liquidity constraints and rebalancing are not modelled. Historical estimates are not forecasts or investment advice.
-
-This project is an academic reconstruction of a FINS2624 iLab exercise and should not be interpreted as a professional investment-management mandate.
