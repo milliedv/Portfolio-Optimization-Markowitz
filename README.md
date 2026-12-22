@@ -1,6 +1,6 @@
 # Portfolio Optimization — Long-only Markowitz Analysis
 
-**Academic project | FINS2624 iLab | Quantitative Finance**
+**Academic project iLab | Quantitative Finance**
 
 ## Overview
 
